@@ -9,11 +9,14 @@ SBIM 开发者中心基于 Github 构建，包括 Wiki 和 Issues 两部 分，�
 
 为方便浏览，Wiki 页面会按照分类进行管理
 
-#### 关于读音
-[请参照这里](https://github.com/shimohq/chinese-programmer-wrong-pronunciation)
+#### [关于读音](https://github.com/shimohq/chinese-programmer-wrong-pronunciation)
 
-#### 通用代码风格
-待完善
+#### 编码规范（待完善）
 
-#### git 提交
-[参照这里](https://github.com/linuxdeepin/developer-center/wiki/Git-Commit-Message-Style)
+#### 通用代码风格（待完善）
+
+#### [git 提交](https://github.com/linuxdeepin/developer-center/wiki/Git-Commit-Message-Style)
+
+### 参考文档
+- https://github.com/linuxdeepin/developer-center/wiki
+- https://github.com/shimohq/chinese-programmer-wrong-pronunciation
