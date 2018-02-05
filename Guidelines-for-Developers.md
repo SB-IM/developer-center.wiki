@@ -7,18 +7,19 @@
 开发请在 dev 分支上进行
 
 如下图所示：
-master
-|
-| \ 
-|   dev 
-|    |
-|    |   \
-|    |   feature
-|    |   /
-|    merge
-|    |
-|   /
-|  /
-merge
+
+    master
+    |
+    | \ 
+    |   dev 
+    |    |
+    |    |   \
+    |    |   feature
+    |    |   /
+    |    merge
+    |    |
+    |   /
+    |  /
+    merge
 
 master 分支会连接 ci 系统 自动化构建发布
