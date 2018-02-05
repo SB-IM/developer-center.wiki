@@ -14,3 +14,23 @@
 
     Class Code {
     }
+
+关于;
+
+能不写尽量不写，新时代编程语言不应该有;
+
+空格通一使用 Python 的风格，一个制表符 == 四个空格
+
+#### 参考资料
+- C++
+    - https://github.com/linuxdeepin/developer-center/wiki/Cpp-Styles
+- Java
+    - https://github.com/codeset/google-java-styleguide
+    - https://github.com/alibaba/Alibaba-Java-Coding-Guidelines
+- JavaScript
+    - https://github.com/crown3/FE-Code-Style-Guide/blob/master/javascript/README.md
+    - https://github.com/snandy/JS-Style-Guide
+- Python
+    - https://www.python.org/dev/peps/pep-0008/
+- Ruby && Rails
+    - https://github.com/bbatsov/rails-style-guide
