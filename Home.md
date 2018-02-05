@@ -1,5 +1,3 @@
-Welcome to the developer-center wiki!
-
 SBIM 开发者中心
 =====
 
@@ -8,14 +6,15 @@ SBIM 开发者中心基于 Github 构建，包括 Wiki 和 Issues 两部 分，�
 任何人可以帮忙完善 Wiki 的内容，比如可以为中文页面添加翻译等，但为保证 文档格式一致，
 
 为方便浏览，Wiki 页面会按照分类进行管理
+#### [开发者指南](https://github.com/SB-IM/developer-center/wiki/Guidelines-for-Developers)
+
+#### [通用代码风格](https://github.com/SB-IM/developer-center/wiki/Common-Code-Style)
+
+#### [Git 提交](https://github.com/linuxdeepin/developer-center/wiki/Git-Commit-Message-Style)
 
 #### [关于读音](https://github.com/shimohq/chinese-programmer-wrong-pronunciation)
 
-#### 编码规范（待完善）
 
-#### 通用代码风格（待完善）
-
-#### [git 提交](https://github.com/linuxdeepin/developer-center/wiki/Git-Commit-Message-Style)
 
 ### 参考文档
 - https://github.com/linuxdeepin/developer-center/wiki
