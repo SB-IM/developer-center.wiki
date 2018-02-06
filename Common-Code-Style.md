@@ -4,6 +4,35 @@
 作为一家搞硬件的公司，经常要在好多种编程语言下来回切换
 
 本手册意在实现不同编程语言通用风格
+### 文件编码
+- 使用 UTF-8 作为源文件编码
+- 使用 Unix-风格 换行符。(*BSD/Solaris/Linux/OSX 用户被为默认涵盖，Windows 用户必须特别小心.)
+
+> \n是换行，英文是LineFeed，ASCII码是0xA。 \r是回车，英文是Carriage Return ,ASCII码是0xD。 windows下enter是 \n\r,unix下是\n,mac下是\r 
+
+- 如果你正在使用 Git 你可能会想要添加下面的配置设置来保护你的项目（避免）Windows 蔓延过来的换行符:
+
+        $ git config --global core.autocrlf true
+
+- 空格通一使用 Python 的风格，一个制表符 == 四个空格 （好吧。我承认我在JavaScript好ruby里用了两个空格）
+
+### 注释
+无论是#还是// 都要加一个空格
+    #bad
+    # good
+    //bad
+    // good
+
+### Func
+这个问题有点严重（可能会引发圣战）
+因为在ruby python里
+
+    def some_method(some_arr)
+
+在Java JavaScript里
+
+    def someMethod(some_arr)
+待定中。。。。。
 
 ### Class
 通用使用上驼峰命名法
@@ -19,7 +48,7 @@
 
 能不写尽量不写，新时代编程语言不应该有;
 
-空格通一使用 Python 的风格，一个制表符 == 四个空格
+
 
 #### 参考资料
 - C++
