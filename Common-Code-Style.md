@@ -14,7 +14,7 @@
 
         $ git config --global core.autocrlf true
 
-- 空格通一使用 Python 的风格，一个制表符 == 四个空格 （好吧。我承认我在JavaScript好ruby里用了两个空格）
+- 空格通一使用 两个空格 的风格，一个制表符 == 两个空格 （python的PEP8是推荐用四个空格的，用两个空格也可以正常使用）
 
 ### 注释
 无论是#还是// 都要加一个空格
