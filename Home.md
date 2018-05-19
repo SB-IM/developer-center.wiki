@@ -16,6 +16,9 @@ SBIM 开发者中心基于 Github 构建，包括 Wiki 和 Issues 两部 分，�
 
 #### [关于读音](https://github.com/shimohq/chinese-programmer-wrong-pronunciation)
 
+#### [Linux 开机启动](About-Linux-autostart)
+
+
 
 
 ### 参考文档
